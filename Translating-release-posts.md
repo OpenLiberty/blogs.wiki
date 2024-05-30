@@ -99,7 +99,7 @@ blog-available-in-languages:
      - The updates that you make to your branch for the `draft` PR will be automatically picked up by your `staging` PR; there is no need to update it. 
    - Create a PR to the `draft` branch 
    - Merge the PR
-   - Once the site rebuilds, check that everything is correct on the [blogs-draft site](https://blogs-draft-openlibertyio.mqj6zf7jocq.us-south.codeengine.appdomain.cloud/blog/) or [draft site](https://draft-openlibertyio.mqj6zf7jocq.us-south.codeengine.appdomain.cloud/blog/).
+   - Once the site rebuilds, check that everything is correct on the [blogs-draft site](https://blogs-draft-openlibertyio.mqj6zf7jocq.us-south.codeengine.appdomain.cloud/blog/).
 14. Get reviewers to review the updates in your new PR.
 
 You're done! The editors will handle the rest.
