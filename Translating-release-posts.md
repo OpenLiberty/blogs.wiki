@@ -1,6 +1,6 @@
 
 
-These steps are to be completed by the author of the blog post.
+These steps are to be completed by the translator of a GA or Beta release blog post.
 
 1. Clone the repo and create a branch off the default `prod` branch. 
   
@@ -13,10 +13,65 @@ These steps are to be completed by the author of the blog post.
   - Copy the file and paste it into the `/posts/*` subfolder for the language that you are translating into, for example `posts/ja`. Do not change the file name. If no folder exists for your target language, contact a blog administrator to create one for you.
 
 3. Translate the post into your target language.
+  
+  - Follow the local IBM translation policy.
+  - Links: Check link addresses to ensure they match the link addresses in the original blog post. Check that text within links is properly translated.
+  - Code blocks should remain in English (unless you know you have a specific code block that should be translated).
+  - If the post includes a Stack Overflow button, update the Stackoverflow link with your language. (Adding _ja in the svg file name.) 
+   ```
+   [link=https://stackoverflow.com/tags/open-liberty]
+   image::img/blog/blog_btn_stack_ja.svg[Stack Overflowで質問する, align="center"] 
+   ``` 
 
-4. Update the post metadata.
+4. Update the post metadata at the beginning of the file.
+
+  - Add the `additional_authors` field to specify translators credit and the `blog-available-in-languages:` field to link to the translation to the original post.
+  
+  The following code block shows an example metadata section with the new fields added.
+  
+   ```
+   layout: post
+   title: "Open Liberty 23.0.0.10でJava 21をサポート"
+   # Do NOT change the categories section
+   categories: blog
+   author_picture: https://avatars3.githubusercontent.com/lauracowen
+   author_github: https://github.com/lauracowen
+   seo-title: Open Liberty 23.0.0.10でJava 21をサポート - OpenLiberty.io
+   seo-description: 2年前のJava 17以来の長期サポートリリースとなるJava 21をサポート。今すぐお試しください。
+   blog_description: 2年前のJava 17以来の長期サポートリリースとなるJava 21をサポート。今すぐお試しください。
+   open-graph-image: https://openliberty.io/img/twitter_card.jpg
+   open-graph-image-alt: Open Liberty Logo
+   additional_authors:
+   - name: 浅田 かおり (翻訳)
+     github: https://github.com/kaori-asa
+     image: https://avatars0.githubusercontent.com/kaori-asa
+   blog-available-in-languages:
+   - lang: en
+     path: /blog/2023/10/17/2023-10-17-23.0.0.10.html
+   ```  
 
 5. Update the metadata in the original English file to reference your translated file.
+ 
+ - Add the `blog-available-in-languages:` field to the original English file to link it to your translation. The following example shows how to add this filed to the end of the metadata section in the original post:
+
+```
+---
+layout: post
+title: "Default verbose garbage collection and OpenID Connect back-channel logout support in 24.0.0.3"
+# Do NOT change the categories section
+categories: blog
+author_picture: https://avatars3.githubusercontent.com/dmuelle
+author_github: https://github.com/dmuelle
+seo-title: Default verbose garbage collection and OpenID Connect back-channel logout support in 24.0.0.3 - OpenLiberty.io
+seo-description: Starting in 24.0.0.3, verbose garbage collection is enabled by default when your Java implementation is IBM Java or IBM Semeru Runtimes. Also in this release, OpenID Connect clients and servers in Open Liberty now support back-channel logout.
+blog_description: Starting in 24.0.0.3, verbose garbage collection is enabled by default when your Java implementation is IBM Java or IBM Semeru Runtimes. Also in this release, OpenID Connect clients and servers in Open Liberty now support back-channel logout.
+open-graph-image: https://openliberty.io/img/twitter_card.jpg
+open-graph-image-alt: Open Liberty Logo
+blog-available-in-languages:
+- lang: ja
+  path: /ja/blog/2024/03/26/24.0.0.3.html
+---
+```
  
 6. If you are not employed by IBM, in at least one of your commits, sign off the commit using [the Developer Certificate process](./CONTRIBUTING.md).
 
