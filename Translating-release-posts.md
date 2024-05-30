@@ -87,7 +87,7 @@ blog-available-in-languages:
 
 - To find your translated post, go to the English version on the blogs draft site. Look for the **Post available in languages** field at the beginning of the post. This field show your language if you correctly updated the source file metadata in step 5.Click your language to review the translated draft.
 
-- If you see any problems , such as formatting issues or typos, resolve them first in your branch. Then, create another PR into `draft` branch and get the PR merged. Wait for IBM Cloud to rebuild [blogs-draft site](https://blogs-draft-openlibertyio.mqj6zf7jocq.us-south.codeengine.appdomain.cloud/blog/) or [draft site](https://draft-openlibertyio.mqj6zf7jocq.us-south.codeengine.appdomain.cloud/blog/) and verify the change.
+- If you see any problems , such as formatting issues or typos, resolve them first in your branch. Then, create another PR into `draft` branch and get the PR merged. Wait for IBM Cloud to rebuild [blogs-draft site](https://blogs-draft-openlibertyio.mqj6zf7jocq.us-south.codeengine.appdomain.cloud/blog/) and verify the change.
 
 11. When you're happy with the post:
   - Create a PR from your branch (_not_ from the `draft` branch) to the `staging` branch.
