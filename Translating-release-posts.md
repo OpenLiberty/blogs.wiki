@@ -25,11 +25,9 @@ These steps are to be completed by the translator of a GA or Beta release blog p
 
 4. Update the post metadata at the beginning of the file.
 
-  - Add the `additional_authors` field to specify translators credit and the `blog-available-in-languages:` field to link to the translation to the original post.
-  
-  The following code block shows an example metadata section with the new fields added.
-  
+  - Add the `additional_authors` field to specify translators credit and the `blog-available-in-languages:` field to link to the translation to the original post. The following code block shows how to add this field to the end of the metadata section in your translated file.
    ```
+   ---
    layout: post
    title: "Open Liberty 23.0.0.10でJava 21をサポート"
    # Do NOT change the categories section
@@ -48,11 +46,12 @@ These steps are to be completed by the translator of a GA or Beta release blog p
    blog-available-in-languages:
    - lang: en
      path: /blog/2023/10/17/2023-10-17-23.0.0.10.html
+   ---
    ```  
 
 5. Update the metadata in the original English file to reference your translated file.
  
- - Add the `blog-available-in-languages:` field to the original English file to link it to your translation. The following example shows how to add this filed to the end of the metadata section in the original post:
+ - Add the `blog-available-in-languages:` field to the original English file to link it to your translation. The following example shows how to add this field to the end of the metadata section in the original English file.
 
 ```
 ---
